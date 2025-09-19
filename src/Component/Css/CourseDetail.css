@@ -1,0 +1,93 @@
+/* ===== Global Page Styles ===== */
+.cd-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  color: #333;
+}
+
+.cd-course-title {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.cd-course-description {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ===== Video Player ===== */
+.cd-video-container {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  background-color: #000;
+}
+
+.cd-video-container video {
+  border-radius: 12px;
+}
+
+/* ===== Navigation Buttons ===== */
+.cd-nav-buttons button {
+  border-radius: 6px;
+  min-width: 100px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.cd-nav-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+/* ===== Sidebar Topics & Subtopics ===== */
+.cd-topic-header {
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  transition: all 0.2s ease;
+}
+
+.cd-topic-header:hover {
+  background-color: #f0f2f5;
+}
+
+.cd-subtopic-container {
+  background-color: #f8f9fa;
+  border-left: 3px solid #0d6efd;
+  margin-bottom: 5px;
+}
+
+.cd-subtopic-item {
+  padding-left: 25px;
+  border: none;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.cd-subtopic-item:hover {
+  background-color: #e3f2fd;
+}
+
+.cd-active-subtopic {
+  background-color: #0d6efd;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 0 6px 6px 0;
+}
+
+/* ===== Collapse smooth animation ===== */
+.collapse {
+  transition: all 0.3s ease;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .cd-video-container video { height: 250px; }
+  .cd-nav-buttons button { min-width: 90px; font-size: 0.9rem; }
+}
+
+@media (max-width: 576px) {
+  .cd-video-container video { height: 200px; }
+}

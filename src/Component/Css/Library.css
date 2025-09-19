@@ -1,0 +1,29 @@
+/* src/Css/Library.css */
+
+.library-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
+
+h2 {
+  font-weight: bold;
+  color: #2d3436;
+}
+
+.add-form {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+}
+
+.table-header {
+  background-color: #2d3436;
+  color: white;
+  text-align: center;
+}
+
+table td {
+  vertical-align: middle;
+  font-size: 15px;
+}

@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Global Light Theme */
+body.light {
+  background-color: white;
+  color: black;
+}
+
+/* Global Dark Theme */
+body.dark {
+  background-color: #121212;
+  color: white;
+}
+
+/* Example: Navbar */
+body.dark .custom-navbar {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.light .custom-navbar {
+  background-color: #f8f9fa;
+  color: black;
+}
+
+/* Apply for main content too */
+body.dark .main-content {
+  background-color: #1f1f1f;
+  color: white;
+}
+
+body.light .main-content {
+  background-color: #ffffff;
+  color: black;
+}

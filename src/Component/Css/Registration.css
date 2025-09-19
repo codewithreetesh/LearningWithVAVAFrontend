@@ -1,0 +1,107 @@
+/* Background with subtle gradient and soft texture */
+
+.Registration-wrapper{
+  background: linear-gradient(to right top, #f7faff, #e3ecf7);
+  background-image: url("../../assets/Images/11.jpg");
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* Container Styling */
+.container {
+  background-color: transparent;  
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+/* Card Design */
+.card {
+ background-color: rgba(255, 255, 255, 0.0005); /* % visible white */
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);  /* 🔥 Makes text readable while background blurs */
+  -webkit-backdrop-filter: blur(8px);
+  padding: 2rem;
+  margin-top: 40px;
+  transition: transform 1s ease, box-shadow 1s ease;
+  border: none;
+}
+
+h2, label {
+  color: #333;
+}
+.card:hover {
+  transform: translateY(-30px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Title */
+.card h2 {
+  font-weight: 700;
+  color: #0d47a1;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Form Labels */
+.form-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+}
+
+/* Form Inputs & Selects */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border: 1px solid #cfd8dc;
+  padding: 10px 14px;
+  font-size: 1rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 0.25rem rgba(25, 118, 210, 0.2);
+}
+
+/* Textarea style */
+textarea.form-control {
+  resize: none;
+}
+
+/* Submit Button */
+button[type="submit"] {
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: linear-gradient(to right, #1976d2, #0d47a1);
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(to right, #0d47a1, #1976d2);
+  box-shadow: 0 6px 16px rgba(25, 118, 210, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Responsive Enhancements */
+@media (max-width: 768px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .form-control,
+  .form-select {
+    font-size: 0.95rem;
+  }
+
+  button[type="submit"] {
+    font-size: 1rem;
+  }
+}

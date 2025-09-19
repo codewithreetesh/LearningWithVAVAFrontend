@@ -1,0 +1,27 @@
+.courses-container {
+  padding: 100px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.courses-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  border-left: 6px solid #6c63ff;
+  padding-left: 12px;
+}
+
+.no-course {
+  font-size: 18px;
+  color: #777;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}

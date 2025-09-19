@@ -1,0 +1,46 @@
+/* QuestionCard ke liye scoped classes (eqc = exam-question-card) */
+
+.eqc-card {
+  border: 2px solid #e3e6f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+.eqc-card:hover {
+  transform: translateY(-3px);
+}
+
+.eqc-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 15px;
+}
+
+.eqc-options {
+  margin-top: 10px;
+}
+
+.eqc-option-item {
+  padding: 12px 16px;
+  border-radius: 8px !important;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: 1px solid #ddd !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.eqc-option-item:hover {
+  background-color: #f8f9fa;
+  border-color: #007bff !important;
+  color: #007bff;
+}
+
+.eqc-option-selected {
+  background-color: #007bff !important;
+  color: #fff !important;
+  font-weight: 500;
+  border-color: #007bff !important;
+}

@@ -1,0 +1,115 @@
+/* Course Card Advanced */
+.course-card-advanced {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  padding-bottom: 15px;
+}
+
+.course-card-advanced:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* Image Container */
+.course-image-container {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.course-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.course-card-advanced:hover .course-image {
+  transform: scale(1.08);
+}
+
+/* Title */
+.course-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 15px 15px 5px;
+  color: #222;
+  line-height: 1.3;
+}
+
+/* Description */
+.course-desc {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0 15px 10px;
+  min-height: 40px;
+}
+
+/* Price Section */
+.price-section {
+  margin: 0 15px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Paid Courses */
+.price-original {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.price-discounted {
+  color: #2ecc71;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.price-off {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.price-normal {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #007bff;
+}
+
+/* Free Badge */
+.badge-free {
+  background: #28a745;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+/* Add to Cart Button */
+.course-actions {
+  margin: 10px 15px 0;
+}
+
+.btn-add-cart {
+  width: 100%;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-add-cart:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}

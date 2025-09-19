@@ -1,0 +1,39 @@
+.student-nav {
+  background-color: #4c6ef5;
+  color: white;
+}
+
+.dashboard-logo {
+  color: white;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.nav-links .nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin-right: 15px;
+}
+
+.nav-links .nav-link:hover {
+  color: #ffdd59 !important;
+}
+
+.profile-img {
+  border: 2px solid #fff;
+}
+
+.student-footer {
+  background-color: #4c6ef5;
+  color: white;
+  padding: 20px 0;
+  font-size: 14px;
+}
+
+.student-footer p {
+  margin: 0;
+}
+
+.student-footer strong {
+  color: #ffd43b;
+}

@@ -1,0 +1,150 @@
+/* General navbar styling */
+.custom-navbar {
+  background-color: #1e1e2f;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+/* Navbar Brand */
+.custom-navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+
+.custom-navbar .navbar-brand:hover {
+  color: #f0ad4e !important;
+}
+
+/* Nav Links */
+.custom-navbar .nav-link,
+.custom-navbar .dropdown-toggle {
+  color: #ffffff !important;
+  margin-right: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link:focus,
+.custom-navbar .dropdown-toggle:hover {
+  color: #f0ad4e !important;
+}
+
+/* Dropdown Menu */
+.custom-navbar .dropdown-menu {
+  background-color: #2a2a40;
+  border: none;
+}
+
+.custom-navbar .dropdown-item {
+  color: #ffffff;
+}
+
+.custom-navbar .dropdown-item:hover {
+  background-color: #3b3b55;
+  color: #f0ad4e;
+}
+
+/* Search Bar */
+.itemsearch {
+  display: flex;
+  align-items: center;
+  margin-right: 1rem;
+}
+
+.itemsearch input[type="search"] {
+  border-radius: 0.3rem;
+  border: 12px solid #ccc;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.95rem;
+}
+
+.itemsearch button {
+  border-radius: 0.3rem;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.95rem;
+  margin-left: 0.5rem;
+  border: 1px solid #28a745;
+  color: #28a745;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.itemsearch button:hover {
+  background-color: #28a745;
+  color: white;
+}
+
+/* Login button styling */
+.custom-navbar .ms-3 {
+  color: #ffffff !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.custom-navbar .ms-3:hover {
+  color: #f0ad4e !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .itemsearch {
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+
+  .itemsearch input[type="search"] {
+    width: 100%;
+  }
+
+  .itemsearch button {
+    width: 100%;
+  }
+
+  /* Ensure dropdown and links still look good on mobile */
+  .custom-navbar .nav-link,
+  .custom-navbar .dropdown-toggle {
+    color: #ffffff !important;
+  }
+
+  .custom-navbar .nav-link:hover,
+  .custom-navbar .dropdown-toggle:hover {
+    color: #f0ad4e !important;
+  }
+}
+/* Header.css */
+
+/* Cart Icon Container */
+.nav-link.position-relative img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.nav-link.position-relative img:hover {
+  transform: scale(1.1);
+}
+
+/* Badge Styling */
+.nav-link .badge {
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 0.25em 0.5em;
+  border-radius: 50%;
+  transform: translate(50%, -50%);
+}
+
+/* Adjust badge position for smaller screens */
+@media (max-width: 768px) {
+  .nav-link .badge {
+    top: 0;
+    right: 0;
+  }
+}

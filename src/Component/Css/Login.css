@@ -1,0 +1,44 @@
+.login-wrapper {
+  min-height: 100vh;
+  width: 100vw;
+  background-image: url("../../assets/Images/11.jpg"); /* your image path */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+}
+
+.login-card {
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.95
+  ); /* white with little transparency */
+  border-radius: 12px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 400px;
+  margin-left: 520px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+.login-card h3 {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.login-card a {
+  color: #007bff;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.login-card a:hover {
+  text-decoration: underline;
+}

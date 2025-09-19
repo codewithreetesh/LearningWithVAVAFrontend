@@ -1,0 +1,53 @@
+/* CustomToast.css */
+
+/* Container positioning overrides */
+.toast-container {
+  position: fixed !important;
+  top: 10%;
+  left: 85%;
+  transform: translate(-50%, -50%);
+
+  z-index: 1055 !important;
+}
+
+/* Custom toast styling */
+.custom-toast {
+  background: linear-gradient(135deg, #004e92, #000428);
+  color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  border: 1px solid #007bff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeSlideIn 0.5s ease-out;
+}
+
+/* Toast body */
+.custom-toast .toast-body {
+  color: #fff;
+  font-size: 16px;
+}
+
+/* Success variant */
+.custom-toast.bg-success {
+  background: linear-gradient(135deg, #28a745, #218838);
+  border-color: #1e7e34;
+}
+
+/* Danger variant */
+.custom-toast.bg-danger {
+  background: linear-gradient(135deg, #dc3545, #c82333);
+  border-color: #bd2130;
+}
+
+/* Animation */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

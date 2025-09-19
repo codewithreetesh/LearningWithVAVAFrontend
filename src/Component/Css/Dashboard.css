@@ -1,0 +1,83 @@
+/* Pure container height and background */
+.dashboard-container {
+  height: 100vh;
+  background: #f5f7fa; /* light subtle background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar styling */
+.dashboard-sidebar {
+  background: #ffffff;
+  border-right: 2px solid #e0e0e0;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 2px 0 12px rgb(0 0 0 / 0.05);
+}
+
+/* Dashboard heading */
+.dashboard-sidebar h4 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #333;
+  letter-spacing: 1.1px;
+}
+
+/* ListGroup items in sidebar */
+.dashboard-sidebar .list-group-item {
+  font-size: 1.1rem;
+  color: #555;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  padding: 12px 20px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect on items */
+.dashboard-sidebar .list-group-item:hover {
+  background: #007bff;
+  color: white;
+  box-shadow: 0 4px 15px rgb(0 123 255 / 0.3);
+  transform: translateX(5px);
+}
+
+/* Active menu item */
+.dashboard-sidebar .list-group-item.active {
+  background: #0056b3 !important;
+  color: white !important;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgb(0 86 179 / 0.4);
+  border-radius: 10px;
+  transform: translateX(5px);
+}
+
+/* Content area styling */
+.dashboard-content {
+  background: white;
+  padding: 40px 30px;
+  overflow-y: auto;
+  height: 100%;
+  box-shadow: inset 0 0 10px rgb(0 0 0 / 0.03);
+  border-radius: 0 12px 12px 0;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .dashboard-sidebar {
+    padding: 20px 15px;
+  }
+
+  .dashboard-sidebar h4 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+  }
+  
+  .dashboard-sidebar .list-group-item {
+    font-size: 1rem;
+    padding: 10px 15px;
+  }
+}

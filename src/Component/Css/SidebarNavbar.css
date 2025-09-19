@@ -1,0 +1,187 @@
+/* Navbar container */
+.sidebar-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+  height: 56px;
+  transition: width 0.3s ease, margin-left 0.3s ease;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar toggle button */
+.sidebar-navbar-toggle {
+  cursor: pointer;
+  font-size: 22px;
+  user-select: none;
+}
+
+/* Search container */
+.sidebar-navbar-search {
+  flex: 1;
+  margin: 0 20px;
+  position: relative;
+}
+
+.sidebar-navbar-search-input {
+  width: 100%;
+  padding: 6px 30px 6px 10px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.sidebar-navbar-search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #eee;
+  opacity: 0.8;
+}
+
+/* Zoom dropdown */
+.sidebar-navbar-zoom-select {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  margin-right: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Icons container */
+.sidebar-navbar-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+}
+
+.sidebar-navbar-icon {
+  cursor: pointer;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.sidebar-navbar-icon:hover {
+  color: #ffd700; /* golden color on hover */
+}
+
+/* Sidebar menu container */
+.sidebar-menu {
+  position: fixed;
+  top: 0;
+  left: -20%;
+  height: 100vh;
+  width: 20%;
+  background-color: #222831;
+  color: white;
+  padding: 20px;
+  transition: left 0.3s ease;
+  z-index: 1100;
+  overflow-y: auto;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Show sidebar when open */
+.sidebar-menu.open {
+  left: 0;
+}
+
+/* Sidebar menu title */
+.sidebar-menu-title {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 22px;
+  text-align: center;
+  color: #00adb5;
+  font-weight: bold;
+}
+
+/* Sidebar menu list */
+.sidebar-menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Sidebar menu item */
+.sidebar-menu-item {
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+  font-size: 16px;
+  user-select: none;
+  display: flex;
+  align-items: center;
+}
+
+/* Hover effect */
+.sidebar-menu-item:hover {
+  background-color: #393e46;
+  color: #00adb5;
+}
+
+/* Spacer div for nav height */
+.sidebar-navbar-spacer {
+  height: 56px;
+}
+
+/* Dropdown container for ellipsis icon */
+.sidebar-navbar-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Button style (ellipsis icon) */
+.sidebar-navbar-toggle {
+  cursor: pointer;
+  padding: 10px;
+  font-size: 18px;
+  position: relative;
+}
+
+/* Dropdown content box */
+.sidebar-navbar-dropdown-content {
+  display: none;
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: #fff;
+  min-width: 120px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Show the dropdown */
+.sidebar-navbar-dropdown.show .sidebar-navbar-dropdown-content {
+  display: block;
+}
+
+/* Dropdown items */
+.sidebar-navbar-dropdown-content button {
+  width: 100%;
+  padding: 10px 15px;
+  text-align: left;
+  border: none;
+  background-color: #fff;
+  color: #333;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sidebar-navbar-dropdown-content button:hover {
+  background-color: #f0f0f0;
+}

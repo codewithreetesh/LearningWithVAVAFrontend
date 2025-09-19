@@ -1,0 +1,140 @@
+/* ================== NAVBAR ================== */
+.student-navbar {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.student-navbar .navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.student-navbar .nav-links .nav-link {
+  color: #fff;
+  font-weight: 500;
+  margin-right: 15px;
+}
+
+.student-navbar .nav-links .nav-link:hover {
+  color: #ffd700;
+}
+
+.profile-section .profile-img {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #fff;
+}
+
+/* ================== DASHBOARD HEADER ================== */
+.student-dashboard-header {
+  margin: 30px 0;
+}
+
+.student-dashboard-header h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.student-dashboard-header p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* ================== CARDS ================== */
+.student-card {
+  border-radius: 15px;
+  color: #fff;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.student-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.card-body-flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-icon {
+  margin-bottom: 15px;
+}
+
+/* UNIQUE CARD COLORS */
+.student-card.profile {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+.student-card.my-courses {
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.student-card.attendance {
+  background: linear-gradient(135deg, #fc4a1a, #f7b733);
+}
+
+.student-card.assignments {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.student-card.tests {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+}
+
+.student-card.awards {
+  background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+
+.student-card.notifications {
+  background: linear-gradient(135deg, #42275a, #734b6d);
+}
+
+.student-card.Data {
+  background: linear-gradient(135deg, #283c86, #45a247);
+}
+
+.count {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Ensure equal height for all cards */
+.row.align-items-stretch .d-flex {
+  display: flex;
+}
+
+.row.align-items-stretch .flex-fill {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================== FOOTER ================== */
+.student-footer {
+  width: 100%;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 -4px 25px rgba(0,0,0,0.2);
+  border-radius: 0;
+}
+
+.student-footer p {
+  margin: 5px 0;
+  font-size: 1rem;
+}

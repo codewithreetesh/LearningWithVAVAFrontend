@@ -1,0 +1,58 @@
+/* General table styles */
+table th,
+table td {
+  vertical-align: middle !important;
+}
+
+/* Badges for Class Name, Teacher, Subject */
+.class-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff;
+  margin-right: 4px;
+}
+
+/* Colors for badges */
+.class-name-badge {
+  background-color: #007bff; /* Blue */
+}
+
+.teacher-badge {
+  background-color: #28a745; /* Green */
+}
+
+.subject-badge {
+  background-color: #ffc107; /* Yellow */
+}
+
+/* Hover effect for table rows */
+table tbody tr:hover {
+  background-color: #f8f9fa;
+  transition: background-color 0.3s ease;
+}
+
+/* Button spacing */
+.table-actions button {
+  margin-right: 5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  table {
+    font-size: 0.85rem;
+  }
+  .class-badge {
+    font-size: 0.75rem;
+    padding: 3px 6px;
+  }
+}
+
+/* Optional: add shadow / rounded corners to table */
+table {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
